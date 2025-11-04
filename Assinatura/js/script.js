@@ -39,15 +39,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
         // Atualiza o celular com ícone
         const mobileElement = document.getElementById("mobile2");
-        const previewElement = document.querySelector(".preview");
         if (mobileElement) {
             if (formattedCell && !formattedCell.includes('inválido')) {
                 mobileElement.innerHTML = '<i class="fa-solid fa-phone"></i> ' + formattedCell;
                 // Reseta a altura para o valor padrão do CSS
-                previewElement.style.height = "165px";
             } else {
                 mobileElement.innerHTML = '';
-                previewElement.style.height = "150px";
             }
         }
     }
