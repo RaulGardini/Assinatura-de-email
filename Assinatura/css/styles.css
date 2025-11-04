@@ -1,0 +1,433 @@
+body {
+    font-family: Figtree, sans-serif;
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f5f5f5;
+}
+
+.header {
+    width: 100%;
+    height: 10vh;
+    background-color: #102432;
+}
+
+.header img {
+    height: 80px;
+    margin: 19px 35px;
+}
+
+.horizontal-row {
+    border-top: 1px solid #ccc;
+    margin: 35px 0 50px 0;
+}
+
+.signature-generator {
+    display: flex;
+    height: 90vh;
+    background-color: #102432;
+}
+
+
+.signature-form {
+    padding: 2rem;
+    min-width: 30%;
+    height: 73vh;
+    border-radius: 1rem;
+    background-color: #3e5b7d;
+
+}
+
+
+
+.signature-form h1,
+h3 {
+    color: #f7f7f7;
+}
+
+.signature-form input {
+    width: 93%;
+    height: 25px;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #102432;
+    border: 1px solid #8f8f8f;
+    color: #aaaaaa;
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+.signature-form select {
+    width: 100%;
+    height: 48px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #8f8f8f;
+    border-radius: 5px;
+    background-color: #102432;
+    color: #797979;
+    font-size: 0.95rem;
+}
+
+.signature-container {
+    width: 70%;
+    display: flex;
+    margin: 0 10px 10px 0;
+    border-radius: 1rem;
+    flex-direction: column;
+    align-items: center;
+    background-color: #faf1e9;
+}
+
+.signature-container h3 {
+    color: #102432;
+}
+
+.signature-preview {
+    margin-top: 20%;
+    margin-bottom: -100px;
+    padding: 2rem;
+    width: 45%;
+    background-color: #f7f7f7;
+    border-radius: 10px 10px 10px 10px;
+    border-top: 50px solid #102432;
+}
+
+.bolls {
+    font-size: 0.8rem;
+    margin: -65px 0 10px 0;
+}
+
+button {
+    background-color: #3e5b7d;
+    color: #fff;
+    border: none;
+    height: 40px;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.preview {
+    display: flex;
+    width: 520px;
+    /* 12cm convertido para pixels (12 * 37.8) */
+    height: 165px;
+    /* 4cm convertido para pixels (4 * 37.8) */
+    margin: 0 auto;
+    padding: 0;
+    border: 0px solid #ccc;
+    border-radius: 18px;
+    box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.1);
+    background-size: cover;
+    background-position: center;
+}
+
+
+.logo-cell {
+    width: 20%;
+    padding: 14px 0 0 10px;
+    vertical-align: middle;
+}
+
+.logo-cell img {
+    max-width: 95%;
+    max-height: 120px;
+}
+
+.contact-cell {
+    width: 70%;
+    padding: 8px 8px 8px 22px;
+    vertical-align: top;
+    font-size: 10.5px;
+    /* Reduzi um pouco */
+    line-height: 1;
+    /* Adicione para compactar */
+}
+
+.contact-cell p {
+    margin: 0;
+    margin-bottom: 3px;
+    /* Reduzi de 5px para 3px */
+}
+
+fieldset {
+    margin-bottom: 20px;
+}
+
+.generate-image {
+    background-color: #22038f;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    color: #f7f7f7;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    /* espaço entre as linhas e o texto */
+    width: 100%;
+}
+
+.section-title h1 {
+    margin: 0;
+    font-size: 24px;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.section-title hr {
+    flex: 1;
+    border: none;
+    border-top: 2px solid #ccc;
+    /* cor e espessura da linha */
+}
+
+.vertical-line {
+    border-left: 1px solid #4444441a;
+    position: absolute;
+    width: 10px;
+    height: 90px;
+    margin-left: 115px;
+    margin-top: -70px;
+}
+
+.rodape {
+    font-size: 6.5px;
+    text-align: justify;
+    padding: 5px;
+}
+
+.signatura-form-background {
+    background-color: #102432;
+    padding: 0 10px 0 10px;
+    width: 40%;
+}
+
+.button {
+    margin: 158px 0 0 480px;
+    width: 150px;
+}
+
+@media (max-width: 1880px) {
+
+    .header img {
+        height: 72px;
+        margin: 19px 35px;
+    }
+
+    .signature-form {
+        padding: 2rem;
+        font-size: 0.9rem;
+        min-width: 20%;
+        height: 73vh;
+        border-radius: 1rem;
+        background-color: #3e5b7d;
+
+    }
+
+    .signature-form input {
+        width: 93%;
+        height: 20px;
+        padding: 10px;
+        margin-bottom: 10px;
+        background-color: #102432;
+        border: 1px solid #8f8f8f;
+        color: #aaaaaa;
+        border-radius: 5px;
+        font-size: 0.95rem;
+    }
+
+    .signature-form select {
+        width: 100%;
+        height: 44px;
+        padding: 10px;
+        margin-bottom: 10px;
+        border: 1px solid #8f8f8f;
+        border-radius: 5px;
+        background-color: #102432;
+        color: #797979;
+        font-size: 0.95rem;
+    }
+
+    .signatura-form-background {
+        background-color: #102432;
+        padding: 0 10px 0 10px;
+        width: 40.5%;
+    }
+
+    .button {
+        margin: 135px 0 0 400px;
+        width: 150px;
+    }
+
+    .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .signature-preview {
+        margin-top: 20%;
+        margin-bottom: -100px;
+        padding: 2rem;
+        width: 50%;
+        background-color: #f7f7f7;
+        border-radius: 10px 10px 10px 10px;
+        border-top: 50px solid #102432;
+    }
+
+}
+
+@media (max-width: 1680px) {
+
+    .header img {
+        height: 64px;
+        margin: 19px 35px;
+    }
+
+    .signature-form {
+        padding: 2rem;
+        font-size: 0.78rem;
+        min-width: 30%;
+        height: 73vh;
+        border-radius: 1rem;
+        background-color: #3e5b7d;
+
+    }
+
+    .signature-form input {
+        width: 93%;
+        height: 20px;
+        padding: 10px;
+        margin-bottom: 10px;
+        background-color: #102432;
+        border: 1px solid #8f8f8f;
+        color: #aaaaaa;
+        border-radius: 5px;
+        font-size: 0.95rem;
+    }
+
+    .signature-form select {
+        width: 100%;
+        height: 44px;
+        padding: 10px;
+        margin-bottom: 10px;
+        border: 1px solid #8f8f8f;
+        border-radius: 5px;
+        background-color: #102432;
+        color: #797979;
+        font-size: 0.95rem;
+    }
+
+    .signatura-form-background {
+        background-color: #102432;
+        padding: 0 10px 0 10px;
+        width: 36%;
+    }
+
+    .button {
+        margin: 65px 0 0 360px;
+        width: 150px;
+    }
+
+    .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .signature-preview {
+        margin-top: 20%;
+        margin-bottom: -100px;
+        padding: 2rem;
+        width: 55%;
+        background-color: #f7f7f7;
+        border-radius: 10px 10px 10px 10px;
+        border-top: 50px solid #102432;
+    }
+
+}
+
+@media (max-width: 1450px) {
+
+    .header img {
+        height: 55px;
+        margin: 13px 35px;
+    }
+
+    .signature-form {
+        padding: 1rem;
+        font-size: 0.62rem;
+        min-width: 30%;
+        height: 73vh;
+        border-radius: 1rem;
+        background-color: #3e5b7d;
+
+    }
+
+    .signature-form input {
+        width: 93%;
+        height: 15px;
+        padding: 10px;
+        margin-bottom: 10px;
+        background-color: #102432;
+        border: 1px solid #8f8f8f;
+        color: #aaaaaa;
+        border-radius: 5px;
+        font-size: 0.95rem;
+    }
+
+    .signature-form select {
+        width: 100%;
+        height: 37px;
+        padding: 10px;
+        margin-bottom: 10px;
+        border: 1px solid #8f8f8f;
+        border-radius: 5px;
+        background-color: #102432;
+        color: #797979;
+        font-size: 0.95rem;
+    }
+
+    .button {
+        margin: 3px 0 0 270px;
+        width: 150px;
+    }
+
+    .signature-preview {
+        margin-top: 20%;
+        margin-bottom: -100px;
+        padding: 2rem;
+        width: 65%;
+        background-color: #f7f7f7;
+        border-radius: 10px 10px 10px 10px;
+        border-top: 50px solid #102432;
+    }
+
+}
